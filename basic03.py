@@ -1,0 +1,34 @@
+import math
+print("1"+".."*10)
+name="Na Kamden"
+score=100
+print(type(name))
+print(type(score))
+print(name+"的成績是"+str(score))
+
+print(name,score) #間隔預設空白，結尾換行
+print("test1")
+print(name, score, sep="&", end=" ")
+print("test2")
+print(name, score, sep="&", end="\n")
+print("test3")
+
+#參數格式化:%
+# %s ==> str
+# %d ==> int
+# %f ==> float
+# %c ==> char
+print("2"+".."*10)
+print("%s的成績是%d"%(name,score))
+print("PI=%f"%(math.pi))
+print("PI=%10.3hf"%(math.pi))
+print("PI=%6.0f"%(math.pi))
+print("PI=%.3f"%(math.pi))
+
+#參數格式化:format
+print("3"+".."*10)
+print("{}的成績是{}".format(name,score))
+print("PI={}".format(math.pi))
+print("PI={:10.3f}".format(math.pi))
+print("PI+{:6.0f}".format(math.pi))
+print("PI={:.3f}".format(math.pi))
