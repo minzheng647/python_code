@@ -1,0 +1,24 @@
+class Circle:
+    def __init__(self):
+        self.upperBase = 0
+        self.lowerBase = 0
+        self.height = 0
+
+    def area(self):
+        return (self.upperBase+self.lowerBase) * self.height *0.5
+
+num1 = int(input("請輸入上底的數字："))
+print("您輸入上底的數字為：", num1)
+num2 = int(input("請輸入下底的數字："))
+print("您輸入上底的數字為：", num2)
+num3 = int(input("請輸入高的數字："))
+print("您輸入上底的數字為：", num3)
+
+Trapezoid = Circle()
+Trapezoid.upperBase = num1
+Trapezoid.lowerBase = num2
+Trapezoid.height = num3
+
+print(f"Trapezoid Area = {Trapezoid.area()}")
+
+
